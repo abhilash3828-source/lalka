@@ -13,7 +13,7 @@
 }
 .navlist{
     display:flex;
-    gap: 3.5rem;
+    gap: 2rem;
     height:15vh;
     width:100%;
     justify-content: center;
@@ -26,7 +26,7 @@
 .navlist li a{
     text-decoration:none;
     text-transform: uppercase;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     color:#fff;
     position:relative;
 }
@@ -37,7 +37,7 @@
 }
 .left-container{
 background: #262525;
-width: 70%;
+width: 75%;
 padding-left: 3rem;
 
 
@@ -45,7 +45,7 @@ padding-left: 3rem;
 }
 .right-container{
 background: linear-gradient(-45deg, #3877ff, #262525 70%);
-width: 30%;
+width: 25%;
 
 }
 .icons .fa-brands{
@@ -69,17 +69,17 @@ width: 30%;
     color:#fff;
 }
 .content .intro span{
-    font-size:1.8rem;  
+    font-size:1.3rem;  
     color:#5DB9EE;
 }
 .content h1{
-    font-size:4rem;  
+    font-size:2.9rem;  
     color:#5DB9EE;
 }
 .content .detail{
-    font-size: 1rem;
+    font-size: 0.9rem;
     color:#fff;
-    max-width:42rem;
+    max-width:33rem;
     margin:1.1rem 0 3rem 0;/*top right bottom left*/
     line-height:1.8rem;
 
@@ -126,7 +126,7 @@ button:nth-child(2):hover{
     position:absolute;
     border-radius:50%;
     top: 50%;
-    left: 70%;
+    left: 72%;
     transform: translate(-50%, -50%);
 }
 .design .circle:nth-child(1){
@@ -274,7 +274,7 @@ width:38rem;
     .design {
         display: flex;
         justify-content: center;
-        margin-top: 2rem;
+        margin-top: 1rem;
     }
 
     .design .circle {
@@ -289,8 +289,8 @@ width:38rem;
     }
 
     .design .circle:nth-child(2) {
-        width: 15rem;
-        height: 15rem;
+        width: 12rem;
+        height: 12rem;
     }
 }
 /* ===== TOOLS (FRONT PAGE BOTTOM) ===== */
@@ -305,21 +305,21 @@ width:38rem;
 }
 
 .tools h2{
-    font-size:2.2rem;
+    font-size:2rem;
     color:#2b2218;
     margin-bottom:1.5rem;
 }
 
 .tools-icons{
     display:flex;
-    justify-content:center;
+    justify-content:left;
     gap:1.5rem;
     flex-wrap:wrap;
 }
 
 .tools-icons img{
-    width:65px;
-    height:65px;
+    width:55px;
+    height:55px;
     border-radius:16px;
     background:#fff;
     padding:8px;
